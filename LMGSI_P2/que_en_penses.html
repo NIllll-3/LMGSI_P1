@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <title>Què en penses?</title>
+    <link rel="stylesheet" href="que_en_penses.css">
+    <meta name="description" content="Pàgina bàsica HTML">
+ 
+</head>
+<body>
+    <header>
+        <h1 class="page-title">Què et sembla la gastronomia mediterrània?</h1>
+    </header>
+
+    <main>
+        <section>
+            <form action="que_en_penses_enviat.html" method="get">
+            <div class="form-container">
+            <p><b>Primer, explica'ns qui ets</b></p>
+                <label>Email <input type="email" id="email" name="Email" /></label>
+                <label>Nom <input type="text" id="name" name="Name" /></label>
+                <label>Edat <input type="number" id="number" name="Number" /></label>
+            </div>
+
+            <div class="form-container">
+            <p><b>Quin cicle estàs estudiant?</b></p>
+                <label><input type="radio" name="cicle" value="DAM" /> DAM</label>
+                <label><input type="radio" name="cicle" value="DAW" /> DAW</label>
+                <label><input type="radio" name="cicle" value="ASIX" /> ASIX</label>
+            <p><b>I en quin curs?</b></p>   
+                <select name="curs" id="curs">
+                    <option value="1r">Primer</option>
+                    <option value="2n">Segon</option>
+                </select>
+            </div>
+            
+            <div class="form-container">
+            <p><b>Marca el temes que vulguis estar sempre al dia!</b></p>
+                <label><input type="checkbox" name="opcio1" value="MenjarSa" /> Menjar sa</label>
+                <label><input type="checkbox" name="opcio2" value="Nutrició" /> Nutrició</label>
+                <label><input type="checkbox" name="opcio3" value="Variació" /> Variació d'Aliments</label>
+                <label><input type="checkbox" name="opcio4" value="Vegetarianisme" /> Vegetarianisme</label>
+            </div>
+
+            <div class="form-container">
+            <p><b>Quina és la teva opinió sobre la gastronomia mediterrània?</b></p>
+                <textarea name="opinió" id="opinió" cols="30" rows="10" placeholder="Escriu aquí la teva opinió..."></textarea>
+            </div>
+
+            <div class="form-container actions-box">
+                <div class="actions">
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Netejar</button>
+                </div>
+            </div>
+            </form>
+        </section>
+    </main>
+</body>
+</html>
